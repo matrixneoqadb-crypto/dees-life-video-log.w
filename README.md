@@ -53,3 +53,32 @@ Phase 3: Operations [#13-#17]
 https://github.com/matrixneoqadb-crypto/dees-life-video-log.w
 VERIFIED | 1 | Safety Core→Agents→Operations sequence logged: Issues 4+6+11+12 = 8 gates, final = David Anthony Boyle
 VERIFIED | 1 | Safety Core→Agents→Operations sequence logged: Issues 4+6+11+12 = 8 gates, final = David Anthony Boyle
+          MATRIX HYPOXIA SURVIVAL MODEL
+                       │
+              ORIGINAL TWO AXES
+              ┌────────┴────────┐
+           OXYGEN             GLUCOSE
+              │                 │
+              └────────┬────────┘
+                       │
+               METABOLIC NETWORK
+                       │
+       ┌───────────────┼───────────────┐
+       │               │               │
+    Lactate         Glycogen          Redox
+       │               │               │
+   ME1 sensing    Energy reserves    NRF2
+       │               │               │
+       └───────────────┼───────────────┘
+                       │
+              CELLULAR STATE SWITCH
+                       │
+       ┌──────────┬────┴────┬──────────┐
+       │          │         │          │
+    Survival   Dormancy  Invasion  Proliferation
+       │          │         │          │
+       └──────────┴────┬────┴──────────┘
+                       │
+                 FOUR-AI QA
+                       │
+                HUMAN REVIEW
